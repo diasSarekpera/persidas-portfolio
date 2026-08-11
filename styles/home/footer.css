@@ -31,3 +31,8 @@
   color: var(--profil-color-text-muted);
   font-size: 0.75rem;
 }
+
+.profil-footer-credit strong {
+  color: var(--profil-color-text-secondary);
+  font-weight: 700;
+}
