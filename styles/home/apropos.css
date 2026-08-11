@@ -3,7 +3,6 @@
    ========================================================================= */
 
 .profil-apropos-texte {
-  max-width: var(--profil-mesure-lecture);
   font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.3rem);
   font-weight: 400;
   line-height: 1.55;
@@ -11,7 +10,6 @@
 }
 
 .profil-apropos-secondaire {
-  max-width: var(--profil-mesure-lecture);
   font-size: 1rem;
   line-height: 1.55;
   color: var(--profil-color-text-secondary);
