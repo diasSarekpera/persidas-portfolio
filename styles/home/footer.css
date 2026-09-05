@@ -32,7 +32,12 @@
   font-size: 0.75rem;
 }
 
-.profil-footer-credit strong {
+.profil-footer-credit a {
   color: var(--profil-color-text-secondary);
-  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.profil-footer-credit a:hover {
+  color: var(--profil-color-text-secondary);
 }
